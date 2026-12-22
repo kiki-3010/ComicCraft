@@ -291,3 +291,5 @@ http://localhost:5173
 
 ## 📄 License
 This project is licensed under the MIT License. Built with pride for ComicCraft creators.
+#   e n c r y p t i o n - v a u l t  
+ 
